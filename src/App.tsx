@@ -19,20 +19,13 @@ import '@ionic/react/css/text-alignment.css';
 import '@ionic/react/css/text-transformation.css';
 import '@ionic/react/css/flex-utils.css';
 import '@ionic/react/css/display.css';
-
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
-
-/* import '@ionic/react/css/palettes/dark.always.css'; */
-/* import '@ionic/react/css/palettes/dark.class.css'; */
 import '@ionic/react/css/palettes/dark.system.css';
 
 /* Theme variables */
 import './theme/variables.css';
+import login from './pages/login';
+import TEMPLATE from './pages/TEMPLATE';
+import menu from './pages/Menu';
 
 setupIonicReact();
 
@@ -41,7 +34,7 @@ const App: React.FC = () => (
     <IonReactRouter>
       <IonRouterOutlet>
        <Route exact path="/" component={login}></Route>
-        <Route  path="/app" component={Menu}></Route>
+        <Route  path="/app" component={menu}></Route>
       </IonRouterOutlet>
     </IonReactRouter>
   </IonApp>
