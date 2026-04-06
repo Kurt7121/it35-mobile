@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { JSX } from 'react';
 import { IonContent, IonFab, IonFabButton, IonFabList, IonHeader, IonIcon, IonTitle, IonToolbar } from '@ionic/react';
 import {
   chevronDownCircle,
@@ -10,7 +10,7 @@ import {
 } from 'ionicons/icons';
 interface ContainerProps { }
 
-const ExploreContainer: React.FC<ContainerProps> = () => {
+const ExploreContainer: React.FC<ContainerProps> = (): JSX.Element => {
   return (
    
         <IonFab slot="fixed" vertical="bottom" horizontal="end">
